@@ -1,0 +1,9 @@
+id: "RULE-002"
+title: "Windows RDP/Local Brute Force"
+description: "Detects multiple failed logon attempts (Event 4625) on a Windows Endpoint."
+mitre_id: "T1110"
+mitre_tactic: "Credential Access"
+severity: "critical"
+# This perfectly matches the text your Windows Agent just sent!
+condition: "Windows Logon Failure detected"
+action: "alert"

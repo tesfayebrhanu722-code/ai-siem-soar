@@ -1,0 +1,9 @@
+# Standard SIEM Rule Format
+id: "RULE-001"
+title: "Unauthorized Root Access Attempt"
+description: "Detects a user attempting to switch to the root user, which indicates privilege escalation."
+mitre_id: "T1078"
+mitre_tactic: "Privilege Escalation"
+severity: "critical"
+condition: "authentication failure.*user=root|FAILED SU \\(to root\\)"
+action: "block"

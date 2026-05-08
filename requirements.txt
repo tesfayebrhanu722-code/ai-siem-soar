@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+kafka-python
+scikit-learn
+pandas
+requests
+schedule
+joblib
+python-dotenv
+psycopg2-binary
+PyYAML

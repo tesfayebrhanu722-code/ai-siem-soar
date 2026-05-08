@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Environments
+venv/
+__pycache__/
+*.pyc
+
+# Databases & Logs
+*.db
+*.log
+/tmp/*
+secure_files/*.QUARANTINED
